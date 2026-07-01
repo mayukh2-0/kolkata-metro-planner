@@ -1,0 +1,12 @@
+# Build artifacts
+metro_planner
+metro_planner.exe
+*.o
+*.obj
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/
+*.swp

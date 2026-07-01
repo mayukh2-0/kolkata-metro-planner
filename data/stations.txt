@@ -1,0 +1,64 @@
+# Kolkata Metro - Station Master File
+# Format: CODE,FULL_NAME,LINE,SEQUENCE_INDEX
+# A station that sits on two lines (an interchange) appears as TWO rows,
+# one per line, with its position (SEQUENCE_INDEX) on that line.
+#
+# ---------------- GREEN LINE (Howrah Maidan - Salt Lake Sector V) ----------------
+HWMM,Howrah Maidan,GREEN,0
+HWHM,Howrah,GREEN,1
+MKNA,Mahakaran,GREEN,2
+KESP,Esplanade,GREEN,3
+SDHM,Sealdah,GREEN,4
+PBGB,Phoolbagan,GREEN,5
+SSSA,Salt Lake Stadium,GREEN,6
+BCSD,Bengal Chemical,GREEN,7
+CCSC,City Centre,GREEN,8
+CPSA,Central Park,GREEN,9
+KESA,Karunamoyee,GREEN,10
+SVSA,Salt Lake Sector V,GREEN,11
+#
+# ---------------- PURPLE LINE (Joka - Majerhat) ----------------
+# (Majerhat - Esplanade - BBD Bag section not yet included: fare data pending)
+KJKA,Joka,PURPLE,0
+KTKP,Thakurpukur,PURPLE,1
+KSKB,Sakher Bazar,PURPLE,2
+KBCR,Behala Chowrasta,PURPLE,3
+KBBR,Behala Bazar,PURPLE,4
+KTRT,Taratala,PURPLE,5
+KMJH,Majerhat,PURPLE,6
+#
+# ---------------- ORANGE LINE (Kavi Subhash - Hemanta Mukhopadhyay) ----------------
+# (Hemanta Mukhopadhyay - Jai Hind/Airport section not yet included: fare data pending)
+KKVS,Kavi Subhash,ORANGE,0
+KSJR,Satyajit Ray,ORANGE,1
+KJNN,Jyotirindra Nandi,ORANGE,2
+KKSK,Kavi Sukanta,ORANGE,3
+KHMD,Hemanta Mukhopadhyay,ORANGE,4
+#
+# ---------------- BLUE LINE (Dakshineswar - Kavi Subhash) ----------------
+KDSW,Dakshineswar,BLUE,0
+KBAR,Baranagar,BLUE,1
+KNAP,Noapara,BLUE,2
+KDMI,Dum Dum,BLUE,3
+KBEL,Belgachia,BLUE,4
+KSHY,Shyambazar,BLUE,5
+KSHO,Shobhabazar,BLUE,6
+KGPK,Girish Park,BLUE,7
+KMHR,Mahatma Gandhi Road,BLUE,8
+KCEN,Central,BLUE,9
+KCWC,Chandni Chowk,BLUE,10
+KESP,Esplanade,BLUE,11
+KPSK,Park Street,BLUE,12
+KMDI,Maidan,BLUE,13
+KRSD,Rabindra Sadan,BLUE,14
+KNBN,Netaji Bhavan,BLUE,15
+KJPK,Jatin Das Park,BLUE,16
+KKHG,Kalighat,BLUE,17
+KRSB,Rabindra Sarobar,BLUE,18
+KMUK,Mahanayak Uttam Kumar,BLUE,19
+KNTJ,Netaji,BLUE,20
+KMSN,Masterda Surya Sen,BLUE,21
+KGTN,Gitanjali,BLUE,22
+KKNZ,Kavi Nazrul,BLUE,23
+KSKD,Shahid Khudiram,BLUE,24
+KKVS,Kavi Subhash,BLUE,25
